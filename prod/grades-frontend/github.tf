@@ -3,7 +3,7 @@ module "frontend_ci" {
 
   role_name = "grades-prd-frontend-ci-role"
   repository_scope = [
-    "repo:dotkom/monoweb:*"
+    "repo:dotkom@693951/grades@1435745042:*"
   ]
 }
 

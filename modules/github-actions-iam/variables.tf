@@ -4,7 +4,9 @@ variable "repository_scope" {
 
   validation {
     condition = alltrue([
-      for scope in var.repository_scope : startswith(scope, "repo:dotkom/")
+      for scope in var.repository_scope : (
+        startswith(scope, "repo:dotkom/") || startswith(scope, "repo:dotkom@")
+      )
     ])
     error_message = "Do not give cross-organization access to any IAM role."
   }
