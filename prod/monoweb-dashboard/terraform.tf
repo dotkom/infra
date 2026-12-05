@@ -14,7 +14,7 @@ terraform {
     }
     sentry = {
       source  = "jianyuan/sentry"
-      version = "0.15.8"
+      version = "0.16.1"
     }
     doppler = {
       source  = "DopplerHQ/doppler"
